@@ -147,3 +147,4 @@
 | 2026-11-25 06:01 | 每日計畫發送 | workflow_dispatch | failure |
 | 2026-11-26 06:01 | 每日計畫發送 | workflow_dispatch | failure |
 | 2026-11-27 06:01 | 每日計畫發送 | workflow_dispatch | failure |
+| 2026-11-30 06:01 | 每日計畫發送 | workflow_dispatch | failure |
