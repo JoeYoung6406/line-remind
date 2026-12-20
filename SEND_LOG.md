@@ -165,3 +165,4 @@
 | 2026-12-16 06:01 | 每日計畫發送 | workflow_dispatch | success |
 | 2026-12-17 06:01 | 每日計畫發送 | workflow_dispatch | success |
 | 2026-12-18 06:01 | 每日計畫發送 | workflow_dispatch | success |
+| 2026-12-21 06:01 | 每日計畫發送 | workflow_dispatch | success |
