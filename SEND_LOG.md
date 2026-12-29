@@ -173,3 +173,4 @@
 | 2026-12-25 06:01 | 每日計畫發送 | workflow_dispatch | failure |
 | 2026-12-28 06:01 | 每日計畫發送 | workflow_dispatch | failure |
 | 2026-12-29 06:01 | 每日計畫發送 | workflow_dispatch | failure |
+| 2026-12-29 19:00 | LINE 聚會提醒 | workflow_dispatch | success |
